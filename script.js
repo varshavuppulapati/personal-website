@@ -44,3 +44,28 @@ const navIO = new IntersectionObserver((entries)=>{
   });
 }, { rootMargin:'-45% 0px -50% 0px' });
 sections.forEach(s=>navIO.observe(s));
+
+/* ---------- video modal (plays demo inline, never downloads) ---------- */
+(function(){
+  const modal = document.getElementById('videoModal');
+  const player = document.getElementById('videoModalPlayer');
+  if(!modal || !player) return;
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+  }
+  document.querySelectorAll('[data-video]').forEach(trigger=>{
+    trigger.addEventListener('click', e=>{
+      e.preventDefault();
+      player.src = trigger.getAttribute('data-video');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden','false');
+      player.play().catch(()=>{});
+    });
+  });
+  modal.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click', closeModal));
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+})();

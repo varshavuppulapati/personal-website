@@ -97,6 +97,11 @@
             <div class="stat"><div class="n">🏆</div><div class="l">T-Mobile Hackathon Winner</div></div>
             <div class="stat"><div class="n">1</div><div class="l">Published paper</div></div>
           </div>
+          <ul class="quick-facts">
+            <li><span>Major</span><b>Engineering — CS Track</b></li>
+            <li><span>Minor</span><b>Mathematics</b></li>
+            <li><span>Most recent</span><b>Software Engineer Intern, T-Mobile</b></li>
+          </ul>
           <img class="about-photo" src="assets/images/me.jpg" alt="Varsha Vuppulapati">
         </div>
       </div>
@@ -192,8 +197,8 @@
         <div class="tags"><span>Python</span><span>LLM</span><span>Deepgram</span><span>React</span><span>FastAPI</span><span>WebSockets</span></div>
         <div class="links">
           <a href="https://github.com/varshavuppulapati/trep-ai" target="_blank" rel="noopener">Code ↗</a>
-          <a href="assets/trep-demo.mov" target="_blank" rel="noopener">Demo ↗</a>
-          <a href="assets/trep-presentation.pptx" target="_blank" rel="noopener">Slides ↗</a>
+          <a href="assets/trep-demo.mov" data-video="assets/trep-demo.mov">Watch demo ▶</a>
+          <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fvarshavuppulapati.github.io%2Fpersonal-website%2Fassets%2Ftrep-presentation.pptx" target="_blank" rel="noopener">Slides ↗</a>
         </div>
       </article>
 
@@ -253,7 +258,7 @@
         <p>Built the embedded software and computer vision (MobileNetV2) for an autonomous waterway-cleanup robot, boosting real-time trash-detection accuracy by 15%.</p>
         <div class="tags"><span>Computer Vision</span><span>MobileNetV2</span><span>Embedded</span><span>Python</span></div>
         <div class="links">
-          <a href="assets/PETER-report.pdf" target="_blank" rel="noopener">Report ↗</a>
+          <a href="https://docs.google.com/viewer?url=https%3A%2F%2Fvarshavuppulapati.github.io%2Fpersonal-website%2Fassets%2FPETER-report.pdf&embedded=true" target="_blank" rel="noopener">Report ↗</a>
         </div>
       </article>
 
@@ -270,7 +275,7 @@
     </div>
     <div class="award-grid">
       <div class="award reveal"><div class="ic">🏆</div><h3>3rd Place Winner — National T-Mobile Hackathon</h3><p>Placed 3rd for building T-Rep, an agentic AI retail voice assistant.</p></div>
-      <div class="award reveal"><div class="ic">📄</div><h3>Published Research</h3><p>Co-authored a study comparing VGG-16 and VGG-19 CNNs for crop classification, reaching up to 98.7% accuracy. <a href="https://odsie2023.refconf.com/data/cnf1668442900/uploads/ODSIE_2023-Full-_Conference_Book-_05-02-2024.pdf" target="_blank" rel="noopener" style="color:var(--rose-deep);font-weight:600">Read the paper ↗</a></p></div>
+      <div class="award reveal"><div class="ic">📄</div><h3>Published Research</h3><p>Co-authored a study comparing VGG-16 and VGG-19 CNNs for crop classification, reaching up to 98.7% accuracy. <a href="https://docs.google.com/viewer?url=https%3A%2F%2Fodsie2023.refconf.com%2Fdata%2Fcnf1668442900%2Fuploads%2FODSIE_2023-Full-_Conference_Book-_05-02-2024.pdf&embedded=true" target="_blank" rel="noopener" style="color:var(--rose-deep);font-weight:600">Read the paper ↗</a></p></div>
     </div>
   </div>
 </section>
@@ -337,8 +342,16 @@
   </div>
 </footer>
 
+<!-- ======================= VIDEO MODAL (in-page player, never downloads) ======================= -->
+<div class="video-modal" id="videoModal" aria-hidden="true">
+  <div class="video-modal-backdrop" data-close></div>
+  <div class="video-modal-inner">
+    <button class="video-modal-close" data-close aria-label="Close video">✕</button>
+    <video id="videoModalPlayer" controls playsinline></video>
+  </div>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
-<!-- redeploy trigger -->
 
