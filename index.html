@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 <div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
@@ -161,18 +161,20 @@
       <h2 class="sec-title">Where I've worked</h2>
     </div>
     <div class="timeline">
-      <div class="job reveal">
+      <div class="job reveal job-with-photo">
+        <div class="job-main">
+          <div class="top"><div><h3>Software/Network Engineer Intern</h3><div class="co">T-Mobile · Core Messaging Network Engineering</div></div>
+            <div class="when">May 2026 – Aug 2026</div></div>
+          <div class="where">Bellevue, WA · On-site</div>
+          <ul>
+            <li>Built a <b>Python audit platform</b> that checks node configurations against approved baselines across four production messaging services, cutting audit time from hours to minutes.</li>
+            <li>Engineered a <b>syntax-aware diff engine</b> that classifies every change as match, drift, missing, or extra — filtering roughly 14,000 false-positive lines, making the network more reliable for millions of T-Mobile users.</li>
+            <li>Integrated an <b>AI assistant (Claude via LiteLLM)</b> into a service-aware Flask dashboard for real-time, plain-language answers about any node.</li>
+            <li>Automated the audit to run unattended every morning via <b>cron</b>, emailing HTML/JSON reports and a weekly summary.</li>
+            <li>Secured the platform with enterprise <b>SAML single sign-on</b> and built a central landing page bringing the team's tools under one sign-on.</li>
+          </ul>
+        </div>
         <img class="job-photo" src="assets/images/tmobile.jpg" alt="Varsha at T-Mobile">
-        <div class="top"><div><h3>Software/Network Engineer Intern</h3><div class="co">T-Mobile · Core Messaging Network Engineering</div></div>
-          <div class="when">May 2026 – Aug 2026</div></div>
-        <div class="where">Bellevue, WA · On-site</div>
-        <ul>
-          <li>Built a <b>Python audit platform</b> that checks node configurations against approved baselines across four production messaging services, cutting audit time from hours to minutes.</li>
-          <li>Engineered a <b>syntax-aware diff engine</b> that classifies every change as match, drift, missing, or extra — filtering roughly 14,000 false-positive lines, making the network more reliable for millions of T-Mobile users.</li>
-          <li>Integrated an <b>AI assistant (Claude via LiteLLM)</b> into a service-aware Flask dashboard for real-time, plain-language answers about any node.</li>
-          <li>Automated the audit to run unattended every morning via <b>cron</b>, emailing HTML/JSON reports and a weekly summary.</li>
-          <li>Secured the platform with enterprise <b>SAML single sign-on</b> and built a central landing page bringing the team's tools under one sign-on.</li>
-        </ul>
       </div>
       <div class="job reveal">
         <div class="top"><div><h3>Google Technical Product Lead</h3><div class="co">Product@TAMU</div></div>
@@ -299,7 +301,12 @@
       <h2 class="sec-title">Recognition</h2>
     </div>
     <div class="award-grid">
-      <div class="award reveal"><div class="ic">🏆</div><h3>3rd Place Winner — National T-Mobile Hackathon</h3><p>Won 3rd place across all branches with T-Rep, a hands-free AI retail co-pilot: real-time voice transcription (Deepgram) follows the live conversation, an LLM detects intent, and it auto-surfaces plans, promos, and exact bill changes so reps stay face-to-face instead of on a tablet. The agentic execution engine (React, FastAPI) completes actions like plan switches and upgrades by voice, cutting a typical visit from 22 to 8 minutes.</p></div>
+      <div class="award reveal"><div class="ic">🏆</div><h3>3rd Place Winner — National T-Mobile Hackathon</h3>
+        <ul class="award-bullets">
+          <li>Won 3rd place across all branches with T-Rep, a hands-free AI retail co-pilot: real-time voice transcription (Deepgram) follows the live conversation, an LLM detects intent, and it auto-surfaces plans, promos, and exact bill changes so reps stay face-to-face instead of on a tablet.</li>
+          <li>Built an agentic execution engine (React, FastAPI) that completes actions like plan switches and upgrades by voice; grounded in store-staff interviews, it cut a typical visit from 22 to 8 minutes.</li>
+        </ul>
+      </div>
       <div class="award reveal"><div class="ic">📄</div><h3>Published Research</h3><p>Co-authored a study comparing VGG-16 and VGG-19 CNNs for crop classification, reaching up to 98.7% accuracy. <a href="https://docs.google.com/viewer?url=https%3A%2F%2Fodsie2023.refconf.com%2Fdata%2Fcnf1668442900%2Fuploads%2FODSIE_2023-Full-_Conference_Book-_05-02-2024.pdf&embedded=true" target="_blank" rel="noopener" style="color:var(--rose-deep);font-weight:600">Read the paper ↗</a></p></div>
     </div>
   </div>
