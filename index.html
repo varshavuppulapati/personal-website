@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Varsha Vuppulapati — Software Engineer</title>
+<meta name="description" content="Varsha Vuppulapati — Computer Science student building AI-driven software that solves real problems." />
+
+<!-- ============================================================
+     FAVICON (the VV monogram, inline) — no extra file needed
+     ============================================================ -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F472B6'/%3E%3Cstop offset='0.5' stop-color='%23EC4899'/%3E%3Cstop offset='1' stop-color='%23C084FC'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='26' fill='url(%23g)'/%3E%3Cpath d='M22 32 L36 68 L44 68 L30 32 Z M56 32 L70 68 L78 68 L64 32 Z' fill='white'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand" aria-label="Varsha Vuppulapati home">
+      <!-- VV monogram logo -->
+      <svg class="logo" viewBox="0 0 100 100" role="img" aria-label="VV logo">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F472B6"/><stop offset="0.5" stop-color="#EC4899"/><stop offset="1" stop-color="#C084FC"/>
+        </linearGradient></defs>
+        <rect width="100" height="100" rx="26" fill="url(#lg)"/>
+        <path d="M22 32 L36 68 L44 68 L30 32 Z M56 32 L70 68 L78 68 L64 32 Z" fill="white"/>
+      </svg>
+      Varsha V.
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="#contact">Get in touch</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section id="home" class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Available for Summer 2027 internships</span>
+    <h1>Hi, I'm <span class="grad">Varsha</span>.</h1>
+    <div class="roles" id="roles"><b>Software Engineer</b></div>
+    <p class="lead">A Computer Science student who loves building AI-driven software that solves real problems, from training models to shipping full products people actually use.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#projects">View my work
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="icon-btn" href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener" aria-label="GitLab">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m23.6 9.6-.03-.08-3.26-8.5a.85.85 0 0 0-.83-.54.84.84 0 0 0-.8.6l-2.2 6.73H7.53L5.32 1.08a.84.84 0 0 0-.8-.6.85.85 0 0 0-.83.55L.43 9.51l-.03.08a6.05 6.05 0 0 0 2 6.99l.01.01.03.02 4.96 3.72 2.46 1.86 1.5 1.13a1 1 0 0 0 1.2 0l1.5-1.13 2.46-1.86 5-3.74.01-.01a6.05 6.05 0 0 0 2-6.98Z"/></svg></a>
+      <!-- EDIT: LinkedIn (already yours) -->
+      <a class="icon-btn" href="https://www.linkedin.com/in/varsha-vuppulapati/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8h4.52v13H.24V8Zm7.5 0h4.33v1.78h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V21h-4.52v-5.86c0-1.4-.03-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V21H7.74V8Z"/></svg></a>
+      <a class="icon-btn" href="https://devpost.com/varsha-vuppulapati?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav" target="_blank" rel="noopener" aria-label="Devpost">
+        <svg width="19" height="19" viewBox="0 0 24 24"><text x="3.5" y="18" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="currentColor">D</text></svg></a>
+    </div>
+    <div class="loc">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.4 7-11a7 7 0 1 0-14 0c0 4.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Dallas, TX · Open to relocation
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ABOUT ======================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag">About</div>
+      <h2 class="sec-title">A little about me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>Hi, I'm <span class="hl">Varsha</span>! I'm a Junior student at Texas A&amp;M University pursuing a Computer Science major along with a Math minor. I love building impactful tools that solve real problems and make people's lives easier.</p>
+        <p>I'm curious, driven, and genuinely enjoy taking an idea from a rough concept to something that works. I love the problem-solving side of engineering: taking something ambiguous, breaking it down, and building a clean solution that actually holds up. Whether it's <span class="hl">designing with LLMs, working through data, or wiring up a full application</span>, I'm happiest when I'm learning something new and turning it into something real. On the technical side, I like working across the stack and picking up whatever a project needs, from the modeling and data work to the interface people actually touch.</p>
+        <p>But the part I value most is <span class="hl">the people</span>. I do my best work collaborating, bouncing ideas around, learning from teammates with different strengths, and building something together that's better than any of us would have made alone. I care about the team as much as the outcome, and I bring curiosity, ownership, and a lot of energy to whatever I'm part of!</p>
+      </div>
+      <div class="reveal">
+        <div class="stat-card">
+          <div class="stat-row">
+            <div class="stat"><div class="n">3.7</div><div class="l">GPA / 4.0</div></div>
+            <div class="stat"><div class="n">May '28</div><div class="l">Graduation</div></div>
+            <div class="stat"><div class="n">3rd</div><div class="l">T-Mobile Hackathon</div></div>
+            <div class="stat"><div class="n">1</div><div class="l">Published paper</div></div>
+          </div>
+          <img class="about-photo" src="assets/images/me.jpg" alt="Varsha Vuppulapati">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SKILLS ======================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Skills</div>
+      <h2 class="sec-title">Things I build with</h2>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card reveal"><h3><span class="ic">💻</span> Languages</h3>
+        <div class="pills"><span class="pill">Python</span><span class="pill">Java</span><span class="pill">JavaScript</span><span class="pill">TypeScript</span><span class="pill">SQL</span><span class="pill">C++</span><span class="pill">R</span><span class="pill">Bash</span></div></div>
+      <div class="skill-card reveal"><h3><span class="ic">🧩</span> Frameworks &amp; Libraries</h3>
+        <div class="pills"><span class="pill">React</span><span class="pill">Flask</span><span class="pill">Node.js</span><span class="pill">FastAPI</span><span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">TensorFlow</span><span class="pill">PyTorch</span><span class="pill">LangChain</span></div></div>
+      <div class="skill-card reveal"><h3><span class="ic">🤖</span> AI / ML</h3>
+        <div class="pills"><span class="pill">LLM Integration</span><span class="pill">Prompt Engineering</span><span class="pill">Claude API</span><span class="pill">LiteLLM</span><span class="pill">Computer Vision</span><span class="pill">MobileNetV2</span><span class="pill">Model Evaluation</span></div></div>
+      <div class="skill-card reveal"><h3><span class="ic">🛠️</span> Tools &amp; Platforms</h3>
+        <div class="pills"><span class="pill">Linux / RHEL</span><span class="pill">Git &amp; GitLab</span><span class="pill">Power BI</span><span class="pill">AWS</span><span class="pill">Jira</span><span class="pill">Figma</span><span class="pill">REST APIs</span><span class="pill">SAML / SSO</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EXPERIENCE ======================= -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Experience</div>
+      <h2 class="sec-title">Where I've worked</h2>
+    </div>
+    <div class="timeline">
+      <div class="job reveal">
+        <img class="job-photo" src="assets/images/tmobile.jpg" alt="Varsha at T-Mobile">
+        <div class="top"><div><h3>Software Engineer Intern</h3><div class="co">T-Mobile · Messaging Network Engineering</div></div>
+          <div class="when">May 2026 – Aug 2026</div></div>
+        <div class="where">Bellevue, WA · On-site</div>
+        <ul>
+          <li>Built a <b>Python audit platform</b> that checks node configurations against approved baselines across four production messaging services, cutting audit time from hours to minutes.</li>
+          <li>Engineered a <b>syntax-aware diff engine</b> that classifies every change as match, drift, missing, or extra — filtering roughly 14,000 false-positive lines.</li>
+          <li>Integrated an <b>AI assistant (Claude via LiteLLM)</b> into a service-aware Flask dashboard for real-time, plain-language answers about any node.</li>
+          <li>Automated the audit to run unattended every morning via <b>cron</b>, emailing HTML/JSON reports and a weekly summary.</li>
+          <li>Secured the platform with enterprise <b>SAML single sign-on</b> and built a central landing page bringing the team's tools under one sign-on.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Google Technical Product Lead</h3><div class="co">Product@TAMU</div></div>
+          <div class="when">Jan 2026 – May 2026</div></div>
+        <div class="where">College Station, TX · On-site · Part-time</div>
+        <ul>
+          <li>Led a cross-functional <b>Agile team of 7</b>, driving technical feasibility and system-level architecture for AI-powered financial insights and predictive analytics.</li>
+          <li>Applied systems thinking to design <b>AI recommendation engines</b> delivering real-time investment insights and risk assessments at scale.</li>
+          <li>Built research, education, and simulation features for <b>Google Finance</b> using Figma Make and prompt engineering.</li>
+          <li>Conducted IT security, compliance, and risk assessments for AI-driven financial recommendations.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Product Lead</h3><div class="co">Echo App</div></div>
+          <div class="when">Nov 2025</div></div>
+        <div class="where">College Station, TX</div>
+        <ul>
+          <li>Led product vision for <b>Echo</b>, an AI-driven social platform reducing negative engagement through goal-oriented communities.</li>
+          <li>Designed AI-powered <b>behavioral nudges</b> and sentiment-aware interactions to drive positive habits and retention.</li>
+          <li>Defined MVP scope, user journeys, and success metrics; delivered a validated prototype and pitch to judges.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>Product Lead — Adaptive Mode</h3><div class="co">Microsoft Word</div></div>
+          <div class="when">Sep 2025 – Dec 2025</div></div>
+        <div class="where">Remote</div>
+        <ul>
+          <li>Led development of <b>Adaptive Mode</b>, an AI-powered accessibility experience improving usability for users with visual, cognitive, motor, and hearing disabilities.</li>
+          <li>Led user discovery and accessibility audits, synthesizing insights into PRDs and UI requirements; early testing showed <b>30% faster task completion</b> and a <b>40% reduction</b> in perceived cognitive load.</li>
+          <li>Designed adaptive UI systems and <b>Copilot-powered AI guidance</b>; built high-fidelity Figma prototypes to validate UX decisions.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>AI Vision Lead — P.E.T.E.R</h3><div class="co">Trash Extraction Robot</div></div>
+          <div class="when">Oct 2024 – May 2025</div></div>
+        <div class="where">College Station, TX</div>
+        <ul>
+          <li>Led the AI vision product for an autonomous waterway-cleanup robot, translating environmental and operational needs into deployable onboard systems.</li>
+          <li>Drove real-time <b>computer vision</b> strategy using MobileNetV2, improving trash detection accuracy by 15% and enabling reliable autonomous decision-making in field conditions.</li>
+          <li>Led end-to-end AI system integration and validation across models, firmware, and sensors, shipping a live product demo.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="top"><div><h3>AI Software Engineer — Researcher</h3><div class="co">İstinye Üniversitesi · ODSIE</div></div>
+          <div class="when">Nov 2023 – Nov 2024</div></div>
+        <div class="where">Remote, United States</div>
+        <ul>
+          <li>Designed and deployed <b>deep learning pipelines</b> using TensorFlow and Python to detect crop diseases from leaf images.</li>
+          <li>Optimized CNN architectures (VGG-16 vs. VGG-19) with transfer learning, improving precision by 6% and achieving <b>98.7% classification accuracy</b>.</li>
+          <li>Automated data preprocessing and performance-tracking pipelines with NumPy &amp; Pandas, cutting model training time by 25%.</li>
+          <li>Presented technical findings at the international <b>ODSIE Data Science Conference</b> and co-authored the resulting publication on AI in sustainable agriculture.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROJECTS =======================
+     EDIT: for each project, replace the two links (Code / Demo)
+     with your real repo and demo URLs. Delete a <a> if there's no link. -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Projects</div>
+      <h2 class="sec-title">Things I've built</h2>
+      <p class="sec-sub">A few projects I'm proud of. Links go to code and demos.</p>
+    </div>
+    <div class="proj-grid">
+
+      <article class="proj reveal">
+        <img class="proj-photo" src="assets/images/hackathon-team.jpg" alt="T-Rep team at T-Mobile's hackathon">
+        <span class="badge">🏆 3rd place</span>
+        <div class="emoji">🎙️</div>
+        <h3>T-Rep — AI Retail Voice Assistant</h3>
+        <p>A hands-free AI voice agent that listens to the live customer conversation and completes software actions on its own. 3rd place winner, National T-Mobile Hackathon.</p>
+        <div class="tags"><span>Python</span><span>LLM</span><span>Deepgram</span><span>React</span><span>FastAPI</span><span>WebSockets</span></div>
+        <div class="links">
+          <a href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener">Code ↗</a>
+          <a href="assets/trep-demo.mov" target="_blank" rel="noopener">Demo ↗</a>
+          <a href="assets/trep-presentation.pptx" target="_blank" rel="noopener">Slides ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <span class="badge">T-Mobile</span>
+        <div class="emoji">🛡️</div>
+        <h3>Golden Config Audit Tool</h3>
+        <p>A Python audit platform that checks node configurations against approved baselines across four production messaging services — with a syntax-aware diff engine, a built-in Claude/LiteLLM assistant, and a fully automated daily pipeline that replaced hours of manual review with minutes.</p>
+        <div class="tags"><span>Python</span><span>Flask</span><span>Claude / LiteLLM</span><span>SAML SSO</span><span>Cron</span></div>
+        <div class="links">
+          <a href="assets/config-audit-tour.html" target="_blank" rel="noopener">Live Tour ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <span class="badge">Team Lead</span>
+        <div class="emoji">📈</div>
+        <h3>Google Finance AI Integration</h3>
+        <p>Led a 7-member team building an AI-driven financial analytics platform with automated pipelines and Power BI dashboards for tracking, anomaly detection, and reporting.</p>
+        <div class="tags"><span>Python</span><span>Power BI</span><span>AI/ML</span><span>Automation</span><span>Agile</span></div>
+        <div class="links">
+          <a href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://devpost.com/software/google-finance-revamp" target="_blank" rel="noopener">Devpost ↗</a>
+          <a href="https://chorus-child-24091296.figma.site/" target="_blank" rel="noopener">Prototype ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <span class="badge">Accessibility</span>
+        <div class="emoji">🧠</div>
+        <h3>Adaptive Mode — Microsoft Word</h3>
+        <p>An AI-powered accessibility experience for Microsoft Word. Early testing showed 30% faster task completion and 40% lower perceived cognitive load.</p>
+        <div class="tags"><span>LLM</span><span>Accessibility</span><span>UX Research</span><span>Prompt Engineering</span></div>
+        <div class="links">
+          <a href="https://devpost.com/software/microsoft-fozp4v" target="_blank" rel="noopener">Devpost ↗</a>
+          <a href="https://www.figma.com/make/9ySnPrUDi4JOkiV9yGuyLc/Microsoft-Word-Mockup?p=f" target="_blank" rel="noopener">Prototype ↗</a>
+          <a href="https://docs.google.com/presentation/d/1rgULFQq9Wzu7wOYMZQ26Vya-5rn6HZNt9ARh8uOZFQA/edit?slide=id.g24fdd1721c6_1_0#slide=id.g24fdd1721c6_1_0" target="_blank" rel="noopener">Slides ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <span class="badge">Product Lead</span>
+        <div class="emoji">💬</div>
+        <h3>Echo — Social Wellbeing App</h3>
+        <p>An AI-driven social platform reducing negative engagement (doomscrolling) through goal-oriented communities, AI-powered behavioral nudges, and sentiment-aware interactions.</p>
+        <div class="tags"><span>AI/LLM</span><span>Product Design</span><span>Figma</span><span>UX Research</span></div>
+        <div class="links">
+          <a href="https://devpost.com/software/echo-app-hopescrolling" target="_blank" rel="noopener">Devpost ↗</a>
+          <a href="https://lock-ready-86705287.figma.site/" target="_blank" rel="noopener">Prototype ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <span class="badge">Computer Vision</span>
+        <div class="emoji">🤖</div>
+        <h3>P.E.T.E.R — Autonomous Nautical Robot</h3>
+        <p>Built the embedded software and computer vision (MobileNetV2) for an autonomous waterway-cleanup robot, boosting real-time trash-detection accuracy by 15%.</p>
+        <div class="tags"><span>Computer Vision</span><span>MobileNetV2</span><span>Embedded</span><span>Python</span></div>
+        <div class="links">
+          <a href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener">Code ↗</a>
+          <a href="assets/PETER-report.pdf" target="_blank" rel="noopener">Report ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AWARDS & HONORS ======================= -->
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Honors &amp; Awards</div>
+      <h2 class="sec-title">Recognition</h2>
+    </div>
+    <div class="award-grid">
+      <div class="award reveal"><div class="ic">🏆</div><h3>3rd Place Winner — National T-Mobile Hackathon</h3><p>Placed 3rd for building T-Rep, an agentic AI retail voice assistant.</p></div>
+      <div class="award reveal"><div class="ic">📄</div><h3>Published Research</h3><p>Co-authored a study comparing VGG-16 and VGG-19 CNNs for crop classification, reaching up to 98.7% accuracy. <a href="https://odsie2023.refconf.com/data/cnf1668442900/uploads/ODSIE_2023-Full-_Conference_Book-_05-02-2024.pdf" target="_blank" rel="noopener" style="color:var(--rose-deep);font-weight:600">Read the paper ↗</a></p></div>
+      <div class="award reveal"><div class="ic">👩‍💻</div><h3>Aggie Women in Computer Science</h3><p>Active member — mentorship, hands-on labs, and building community around CS.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT / GET IN TOUCH ======================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <h2>Let's build something together</h2>
+      <p>I'm always happy to connect about internships, projects, or just a good conversation about AI. My inbox is open!</p>
+      <div class="contact-actions">
+        <a class="btn btn-white" href="mailto:varsha.vuppulapati@gmail.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Email me</a>
+        <a class="btn btn-outline-w" href="https://www.linkedin.com/in/varsha-vuppulapati/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline-w" href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener">GitLab</a>
+        <a class="btn btn-outline-w" href="https://devpost.com/varsha-vuppulapati?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav" target="_blank" rel="noopener">Devpost</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div>© <span id="year"></span> Varsha Vuppulapati · Built with care.</div>
+    <div class="foot-social">
+      <a class="icon-btn" href="mailto:varsha.vuppulapati@gmail.com" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/varsha-vuppulapati/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8h4.52v13H.24V8Zm7.5 0h4.33v1.78h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V21h-4.52v-5.86c0-1.4-.03-3.2-1.95-3.2-1.96 0-2.26 1.53-2.26 3.1V21H7.74V8Z"/></svg></a>
+      <a class="icon-btn" href="https://gitlab.com/VarshaVuppulapati" target="_blank" rel="noopener" aria-label="GitLab"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="m23.6 9.6-.03-.08-3.26-8.5a.85.85 0 0 0-.83-.54.84.84 0 0 0-.8.6l-2.2 6.73H7.53L5.32 1.08a.84.84 0 0 0-.8-.6.85.85 0 0 0-.83.55L.43 9.51l-.03.08a6.05 6.05 0 0 0 2 6.99l.01.01.03.02 4.96 3.72 2.46 1.86 1.5 1.13a1 1 0 0 0 1.2 0l1.5-1.13 2.46-1.86 5-3.74.01-.01a6.05 6.05 0 0 0 2-6.98Z"/></svg></a>
+      <a class="icon-btn" href="https://devpost.com/varsha-vuppulapati?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav" target="_blank" rel="noopener" aria-label="Devpost"><svg width="17" height="17" viewBox="0 0 24 24"><text x="3.5" y="18" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="currentColor">D</text></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
