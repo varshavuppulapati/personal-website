@@ -88,12 +88,12 @@ section{padding:74px 0;position:relative}
 .about-grid p{color:var(--ink-2);font-size:16.5px;margin:0 0 16px}
 .about-grid p .hl{color:var(--ink);font-weight:600}
 .stat-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-xl);padding:24px;box-shadow:var(--sh-md)}
-.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .stat{padding:6px 0}
 .stat .n{font-family:var(--display);font-weight:700;font-size:30px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat .l{font-size:13px;color:var(--muted);margin-top:2px}
 .photo-ph{margin-top:20px;border-radius:var(--r-lg);border:1.5px dashed var(--line);background:var(--grad-soft);aspect-ratio:16/10;display:grid;place-items:center;color:var(--rose-deep);font-size:13px;text-align:center;padding:16px}
-.about-photo{margin-top:20px;border-radius:var(--r-lg);width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;box-shadow:var(--sh-sm)}
+.about-photo{margin-top:20px;border-radius:var(--r-lg);width:100%;max-height:420px;object-fit:contain;background:var(--grad-soft);box-shadow:var(--sh-sm)}
 
 /* ---------------- SKILLS ---------------- */
 .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -111,7 +111,7 @@ section{padding:74px 0;position:relative}
 .job{position:relative;margin-bottom:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--sh-sm);transition:transform .18s,box-shadow .22s}
 .job:hover{transform:translateX(4px);box-shadow:var(--sh-md)}
 .job::before{content:"";position:absolute;left:-30px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px #fff,0 0 0 6px rgba(236,72,153,.2)}
-.job-photo{float:right;width:88px;height:88px;object-fit:cover;border-radius:var(--r-md);margin-left:16px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
+.job-photo{float:right;width:96px;height:120px;object-fit:contain;background:var(--grad-soft);border-radius:var(--r-md);margin-left:16px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
 .job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
 .job h3{font-size:19px}
 .job .co{color:var(--rose-deep);font-weight:600;font-size:15px}
@@ -127,7 +127,7 @@ section{padding:74px 0;position:relative}
 .proj::after{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--grad);opacity:0;transition:opacity .2s}
 .proj:hover{transform:translateY(-5px);box-shadow:var(--sh-lg);border-color:var(--rose-2)}
 .proj:hover::after{opacity:1}
-.proj-photo{width:calc(100% + 48px);margin:-24px -24px 18px;display:block;height:160px;object-fit:cover;border-radius:var(--r-xl) var(--r-xl) 0 0}
+.proj-photo{width:calc(100% + 48px);margin:-24px -24px 18px;display:block;height:180px;object-fit:contain;background:var(--grad-soft);border-radius:var(--r-xl) var(--r-xl) 0 0}
 .proj .badge{position:absolute;top:20px;right:20px;font-size:11px;font-weight:600;font-family:var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--rose-deep);background:var(--grad-soft);border:1px solid #F6D0E6;padding:4px 10px;border-radius:var(--r-pill)}
 .proj .emoji{font-size:30px}
 .proj h3{font-size:20px;margin:12px 0 8px;max-width:80%}
@@ -144,6 +144,7 @@ section{padding:74px 0;position:relative}
 .award:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:var(--rose-2)}
 .award .ic{font-size:30px;margin-bottom:12px}
 .award h3{font-size:17px;margin-bottom:6px}
+.award .when{font-family:var(--display);font-size:12.5px;color:var(--rose-deep);font-weight:600;margin-bottom:6px}
 .award p{color:var(--ink-2);font-size:14px;margin:0}
 
 /* ---------------- CONTACT ---------------- */
@@ -156,6 +157,15 @@ section{padding:74px 0;position:relative}
 .btn-white:hover{transform:translateY(-2px)}
 .btn-outline-w{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
 .btn-outline-w:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.contact-info{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;position:relative;margin-bottom:22px;font-family:var(--display);font-weight:600;font-size:15px}
+.contact-info a{color:#fff;opacity:.95}
+.contact-info a:hover{opacity:1;text-decoration:underline}
+.contact-form{position:relative;max-width:520px;margin:34px auto 0;display:flex;flex-direction:column;gap:12px}
+.form-row{display:flex;gap:12px}
+.contact-form input,.contact-form textarea{width:100%;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.5);border-radius:var(--r-md);padding:12px 14px;color:#fff;font-family:var(--body);font-size:14.5px;resize:vertical}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:rgba(255,255,255,.75)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.contact-form button{align-self:center;margin-top:4px}
 
 /* ---------------- FOOTER ---------------- */
 footer{padding:40px 0 60px;border-top:1px solid var(--line);margin-top:20px}
@@ -167,6 +177,8 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);margin-top:20px}
   .about-grid{grid-template-columns:1fr}
   .skill-grid,.proj-grid{grid-template-columns:1fr}
   .award-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .form-row{flex-direction:column}
   .menu{position:fixed;inset:66px 0 auto 0;flex-direction:column;background:rgba(255,245,249,.98);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 24px 20px;gap:4px;transform:translateY(-140%);transition:transform .3s cubic-bezier(.2,.7,.2,1);box-shadow:var(--sh-md)}
   .menu.open{transform:translateY(0)}
   .menu a{padding:13px 12px}
