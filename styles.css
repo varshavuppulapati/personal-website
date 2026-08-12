@@ -118,7 +118,7 @@ section{padding:74px 0;position:relative}
 .job{position:relative;margin-bottom:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--sh-sm);transition:transform .18s,box-shadow .22s}
 .job:hover{transform:translateX(4px);box-shadow:var(--sh-md)}
 .job::before{content:"";position:absolute;left:-30px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px #fff,0 0 0 6px rgba(236,72,153,.2)}
-.job-photo{float:right;width:140px;height:175px;object-fit:cover;object-position:center 10%;border-radius:var(--r-md);margin-left:18px;margin-bottom:8px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
+.job-photo{float:right;width:190px;height:235px;object-fit:cover;object-position:center 10%;border-radius:var(--r-md);margin-left:20px;margin-bottom:10px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
 .job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
 .job h3{font-size:19px}
 .job .co{color:var(--rose-deep);font-weight:600;font-size:15px}
@@ -134,7 +134,7 @@ section{padding:74px 0;position:relative}
 .proj::after{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--grad);opacity:0;transition:opacity .2s}
 .proj:hover{transform:translateY(-5px);box-shadow:var(--sh-lg);border-color:var(--rose-2)}
 .proj:hover::after{opacity:1}
-.proj-photo{width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;display:block;height:300px;object-fit:cover;object-position:50% 60%;border-radius:var(--r-xl) var(--r-xl) 0 0}
+.proj-photo{width:calc(100% + 48px);max-width:none;margin:-24px -24px 18px;display:block;height:300px;object-fit:cover;object-position:50% 72%;border-radius:var(--r-xl) var(--r-xl) 0 0}
 .proj .badge{position:absolute;top:20px;right:20px;font-size:11px;font-weight:600;font-family:var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--rose-deep);background:var(--grad-soft);border:1px solid #F6D0E6;padding:4px 10px;border-radius:var(--r-pill)}
 .proj .emoji{font-size:30px}
 .proj h3{font-size:20px;margin:12px 0 8px;max-width:80%}
