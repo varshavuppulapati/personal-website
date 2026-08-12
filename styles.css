@@ -118,7 +118,7 @@ section{padding:74px 0;position:relative}
 .job{position:relative;margin-bottom:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--sh-sm);transition:transform .18s,box-shadow .22s}
 .job:hover{transform:translateX(4px);box-shadow:var(--sh-md)}
 .job::before{content:"";position:absolute;left:-30px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px #fff,0 0 0 6px rgba(236,72,153,.2)}
-.job-photo{float:right;width:190px;height:235px;object-fit:cover;object-position:center 10%;border-radius:var(--r-md);margin-left:20px;margin-bottom:10px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
+.job-photo{float:right;width:240px;height:300px;object-fit:cover;object-position:center 10%;border-radius:var(--r-md);margin-left:22px;margin-bottom:10px;box-shadow:var(--sh-sm);border:1.5px solid var(--line)}
 .job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
 .job h3{font-size:19px}
 .job .co{color:var(--rose-deep);font-weight:600;font-size:15px}
