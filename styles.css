@@ -62,8 +62,8 @@ header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(160%) blur(
 .hero{position:relative;padding:96px 0 84px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;
   background:radial-gradient(600px 340px at var(--mx,70%) var(--my,25%),rgba(236,72,153,.16),transparent 60%);transition:background .2s}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--rose-deep);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:var(--r-pill);box-shadow:var(--sh-sm)}
-.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px rgba(236,72,153,.18)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:15px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--rose-deep);background:#fff;border:1.5px solid var(--rose-2);padding:11px 22px;border-radius:var(--r-pill);box-shadow:var(--sh-md)}
+.eyebrow .dot{width:10px;height:10px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 5px rgba(236,72,153,.2)}
 .hero h1{font-size:clamp(44px,8vw,82px);line-height:1.02;margin:20px 0 6px}
 .hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .roles{font-family:var(--display);font-weight:600;font-size:clamp(18px,3vw,26px);color:var(--ink-2);height:1.4em;margin-bottom:16px}
@@ -105,6 +105,7 @@ section{padding:74px 0;position:relative}
 .skill-card:hover{transform:translateY(-3px);box-shadow:var(--sh-md);border-color:var(--rose-2)}
 .skill-card h3{font-size:16px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .skill-card h3 .ic{font-size:20px}
+.skill-card p{color:var(--ink-2);font-size:14.5px;margin:0;line-height:1.55}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pill{font-size:13px;font-weight:500;padding:7px 13px;border-radius:var(--r-pill);background:var(--grad-soft);color:#8b2f6a;border:1px solid #F6D0E6;transition:.15s}
 .pill:hover{background:var(--rose);color:#fff;border-color:var(--rose);transform:translateY(-1px)}
@@ -131,7 +132,7 @@ section{padding:74px 0;position:relative}
 .proj::after{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--grad);opacity:0;transition:opacity .2s}
 .proj:hover{transform:translateY(-5px);box-shadow:var(--sh-lg);border-color:var(--rose-2)}
 .proj:hover::after{opacity:1}
-.proj-photo{width:calc(100% + 48px);margin:-24px -24px 18px;display:block;height:210px;object-fit:cover;object-position:center 12%;border-radius:var(--r-xl) var(--r-xl) 0 0}
+.proj-photo{width:calc(100% + 48px);margin:-24px -24px 18px;display:block;height:230px;object-fit:cover;object-position:center 60%;border-radius:var(--r-xl) var(--r-xl) 0 0}
 .proj .badge{position:absolute;top:20px;right:20px;font-size:11px;font-weight:600;font-family:var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--rose-deep);background:var(--grad-soft);border:1px solid #F6D0E6;padding:4px 10px;border-radius:var(--r-pill)}
 .proj .emoji{font-size:30px}
 .proj h3{font-size:20px;margin:12px 0 8px;max-width:80%}
